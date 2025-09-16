@@ -1,0 +1,7 @@
+
+{
+  "appId": "com.training.dashboard",
+  "appName": "DashboardTrainingApp",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
